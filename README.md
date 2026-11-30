@@ -568,7 +568,7 @@ Developed as an academic Capstone Project.
 
 -   Navya Syal
 -   Manya Gupta
--   Add the names of other project team members, if applicable.
+-   Zaara Ahmed
 
 ## 📄 License
 
